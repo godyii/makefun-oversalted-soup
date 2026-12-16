@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = 'Add 2 cups unsalted stock and a peeled potato, simmer 15 minutes, then remove the potato. Stir in 1 tsp sugar and a squeeze of lemon to rebalance, finish with a swirl of cream, and serve over plain rice so every bite dilutes the salt.'
+ENTRY = "Ladle out a third, replace with unsalted stock, simmer a peeled potato 15 minutes and discard it. Add sugar, lemon, and cream; serve over plain rice to dilute each bite."
 
 def main() -> None:
     out = Path("/output")
